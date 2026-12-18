@@ -2,15 +2,15 @@
 
 <div dir="rtl">
 
-أنا ريدان أمين، كاتب وصانع أفلام ومطوّر برمجيات من اليمن. أكتب للرسوم المتحركة، وأطوّر أدوات تساعد صنّاع الأفلام والصحفيين على استخدام الذكاء الاصطناعي بالعربية.
+أنا ريدان أمين، كاتب وصانع أفلام من اليمن. شغفي أن أحكي القصص وأصنع الأفلام. وأكثر ما أحبّه في الرسوم المتحركة تلك اللحظة التي أرى فيها شخصية عاشت طويلًا في خيالي تتحرّك وتتكلّم بصوت أعرفه.
 
-أقرب المشاريع إليّ هي التي أحتاجها في عملي. أحيانًا أبدأ يومي بكتابة مشهد، وأنهيه بكتابة أداة تساعدني على تنفيذه.
+دخلت البرمجة إلى حياتي من باب السينما. كنت أبحث عن طريقة أجرّب بها ما أتخيّله على الشاشة، وحين لم أجد الأداة التي أحتاجها، بدأت أكتبها بنفسي.
 
 </div>
 
-I’m **Raidan Ameen**, a Yemeni writer, filmmaker and software developer. I write for animation and build AI tools for filmmakers and journalists who work in Arabic.
+I’m **Raidan Ameen**, a writer and filmmaker from Yemen. I love telling stories through film. What I love most about animation is the moment a character who’s lived in my imagination finally moves and speaks in a voice I recognize.
 
-My favorite projects grow out of my own work. Some days I start by writing a scene and end up writing code to bring it to life.
+Filmmaking led me to programming. I wanted a way to try out the shots I pictured in my head. When I couldn’t find the tool I needed, I started building it myself.
 
 [LinkedIn](https://www.linkedin.com/in/raidan-ameen/) · [IMDb](https://www.imdb.com/name/nm9073821/) · [YouTube](https://www.youtube.com/@raidan-ye) · [GitHub](https://github.com/raidanstudio/)
 
@@ -20,7 +20,7 @@ My favorite projects grow out of my own work. Some days I start by writing a sce
 
 أحيانًا تبدو الجملة سليمة على الورق، وما إن أقرأها بصوت عالٍ حتى أسمع صوتي أنا. عندها أعرف أن عليّ أن أعود إلى الشخصية وأسأل نفسي كيف كانت ستقولها.
 
-هذا ما يشدّني إلى لهجات اليمن في عملي على نماذج اللغة. هل يلتقط النموذج، مثلًا، كيف يتغيّر كلام الشخص نفسه حين ينتقل من الحديث مع صديق طفولته إلى مخاطبة أبيه؟ أحيانًا تتغيّر كلمة واحدة، وأحيانًا يختصر المتحدث نصف ما كان سيقوله.
+ومن حرصي على أن تتكلّم شخصياتي بلهجاتها اليمنية، بدأت أتساءل عن قدرة نماذج اللغة على فهم هذه التفاصيل. هل يلتقط النموذج، مثلًا، كيف يتغيّر كلام الشخص نفسه حين ينتقل من الحديث مع صديق طفولته إلى مخاطبة أبيه؟ أحيانًا تتغيّر كلمة واحدة، وأحيانًا يختصر المتحدث نصف ما كان سيقوله.
 
 وحين أنتقل من كتابة المشهد إلى تنفيذه، تظهر أسئلة أخرى. إذا تخيّلت حركة للكاميرا، كيف أجرّبها والفكرة ما تزال حاضرة؟ من هنا جاءت فكرة **RaidanFlow**. أصف اللقطة في المحادثة، وأجرّب تكوينها في صورة ثابتة، ثم أحرّكها وأراجع النتيجة في المحادثة نفسها.
 
@@ -30,7 +30,7 @@ My favorite projects grow out of my own work. Some days I start by writing a sce
 
 Sometimes a line looks fine on the page, but as soon as I read it aloud, I hear my own voice. That’s my cue to go back and ask how the character would actually say it.
 
-That question follows me into my work with language models and Yemeni dialects. Can a model pick up on the shift in someone’s speech when they turn from a childhood friend to their father? Sometimes a single word changes. Sometimes half the sentence disappears.
+Writing dialogue in Yemeni dialects made me curious about how much of that nuance language models can hear. Can a model pick up on the shift in someone’s speech when they turn from a childhood friend to their father? Sometimes a single word changes. Sometimes half the sentence disappears.
 
 In the studio, a different question comes up. When I picture a camera move, how can I try it while the shot is still fresh in my mind? That’s where **RaidanFlow** came from. I can describe a shot in a chat, explore the composition as a still, then animate it and review the result in the same conversation.
 
