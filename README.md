@@ -2,31 +2,37 @@
 
 <div dir="rtl">
 
-أنا ريدان أمين، أعمل في هندسة البرمجيات والذكاء الاصطناعي والإنتاج المرئي في اليمن.  
-أكتب القصص وأطوّر أدوات تساعدني على تحويل النص إلى مشاهد ورسوم متحركة.  
-أهتم باللغة العربية ولهجات اليمن، وبأن يستطيع المبدع العمل بلغته من أول مسوّدة إلى آخر لقطة.
+أنا ريدان أمين، كاتب وصانع أفلام ومطوّر برمجيات من اليمن. أكتب للرسوم المتحركة، وأطوّر أدوات تساعد صنّاع الأفلام والصحفيين على استخدام الذكاء الاصطناعي بالعربية.
+
+أقرب المشاريع إليّ هي التي أحتاجها في عملي. أحيانًا أبدأ يومي بكتابة مشهد، وأنهيه بكتابة أداة تساعدني على تنفيذه.
 
 </div>
 
-I’m **Raidan Ameen**, a software developer and visual storyteller based in Yemen. I build tools that take a story from script to animation, with a focus on Arabic and the voices of Yemen.
+I’m **Raidan Ameen**, a Yemeni writer, filmmaker and software developer. I write for animation and build AI tools for filmmakers and journalists who work in Arabic.
+
+My favorite projects grow out of my own work. Some days I start by writing a scene and end up writing code to bring it to life.
 
 [LinkedIn](https://www.linkedin.com/in/raidan-ameen/) · [IMDb](https://www.imdb.com/name/nm9073821/) · [YouTube](https://www.youtube.com/@raidan-ye) · [GitHub](https://github.com/raidanstudio/)
 
 <div dir="rtl">
 
-## من الكتابة إلى البرمجة
+## كيف أعرف أن الحوار يشبه أهله؟
 
-حين أكتب حوارًا بين شخصيتين يمنيتين، يهمّني أن يعرف المشاهد من يتكلّم حتى لو أغمض عينيه. اختيار المفردة، ونطق القاف، واللحظة التي يسكت فيها المتحدث، كلها تفاصيل تشكّل الشخصية. وهذا أحد أسباب اهتمامي بما تتعلّمه نماذج اللغة عن اليمن، وما تفقده حين تتعامل مع اللهجات كلها بالطريقة نفسها.
+أحيانًا تبدو الجملة سليمة على الورق، وما إن أقرأها بصوت عالٍ حتى أسمع صوتي أنا. عندها أعرف أن عليّ أن أعود إلى الشخصية وأسأل نفسي كيف كانت ستقولها.
 
-وفي الإنتاج، كثيرًا ما تبدأ الفكرة البرمجية من خطوة أكرّرها وأنا أعمل على مشهد. إذا وصفت لقطة في محادثة، كيف أجرّبها كصورة ثم أحوّلها إلى فيديو وأراجع النتيجة في المكان نفسه؟
+هذا ما يشدّني إلى لهجات اليمن في عملي على نماذج اللغة. هل يلتقط النموذج، مثلًا، كيف يتغيّر كلام الشخص نفسه حين ينتقل من الحديث مع صديق طفولته إلى مخاطبة أبيه؟ أحيانًا تتغيّر كلمة واحدة، وأحيانًا يختصر المتحدث نصف ما كان سيقوله.
+
+وحين أنتقل من كتابة المشهد إلى تنفيذه، تظهر أسئلة أخرى. إذا تخيّلت حركة للكاميرا، كيف أجرّبها والفكرة ما تزال حاضرة؟ من هنا جاءت فكرة **RaidanFlow**. أصف اللقطة في المحادثة، وأجرّب تكوينها في صورة ثابتة، ثم أحرّكها وأراجع النتيجة في المحادثة نفسها.
 
 </div>
 
-## From writing to software
+## Does the dialogue ring true?
 
-When I write dialogue between two Yemeni characters, I want viewers to recognize each speaker with their eyes closed. A word choice, the sound of the letter *qāf*, even the timing of a pause can give a character away. That’s why I care about what language models learn about Yemen and what they miss when they treat Arabic dialects alike.
+Sometimes a line looks fine on the page, but as soon as I read it aloud, I hear my own voice. That’s my cue to go back and ask how the character would actually say it.
 
-Some of my tools start with a task I keep repeating. If I describe a shot in a conversation, can I preview it as a still, animate it and review the result without leaving the conversation? That’s the problem I work on with RaidanFlow.
+That question follows me into my work with language models and Yemeni dialects. Can a model pick up on the shift in someone’s speech when they turn from a childhood friend to their father? Sometimes a single word changes. Sometimes half the sentence disappears.
+
+In the studio, a different question comes up. When I picture a camera move, how can I try it while the shot is still fresh in my mind? That’s where **RaidanFlow** came from. I can describe a shot in a chat, explore the composition as a still, then animate it and review the result in the same conversation.
 
 ## مشاريع مختارة · Selected projects
 
